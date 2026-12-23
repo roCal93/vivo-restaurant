@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.0",
-    "framer-motion": "^15.0.1",
+    "framer-motion": "^15.0.3",
     "js-cookie": "^3.0.8",
     "leaflet": "^1.9.4",
     "next": "16.5.1",
