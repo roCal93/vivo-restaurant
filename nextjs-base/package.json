@@ -23,7 +23,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-leaflet": "^5.0.0",
-    "resend": "^6.50.0"
+    "resend": "^6.51.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -39,7 +39,7 @@
     "eslint-config-next": "16.5.3",
     "husky": "^9.1.6",
     "jsdom": "^31.3.0",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
     "strapi-to-typescript": "^2.0.15",
     "tailwindcss": "^4",
